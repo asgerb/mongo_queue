@@ -18,7 +18,7 @@ gem "mongo_queue"
 config.active_job.queue_adapter = :mongo_queue
 ```
 
-Create the indexes:
+Create the indexes (the worker also does this when it starts):
 
 ```bash
 bin/rails db:mongoid:create_indexes
