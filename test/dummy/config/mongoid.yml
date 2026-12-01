@@ -1,0 +1,17 @@
+development:
+  clients:
+    default:
+      database: mongo_queue_dummy_dev
+      hosts:
+        - <%= ENV.fetch("MONGODB_URL", "localhost:27017") %>
+      options:
+        server_selection_timeout: 1
+
+test:
+  clients:
+    default:
+      database: mongo_queue_dummy_test
+      hosts:
+        - <%= ENV.fetch("MONGODB_URL", "localhost:27017") %>
+      options:
+        server_selection_timeout: 1
